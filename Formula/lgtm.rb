@@ -13,23 +13,23 @@ class Lgtm < Formula
   # asking a user for a Zig toolchain.
   on_macos do
     on_arm do
-      url "https://github.com/kunkka19xx/lgtm/releases/download/v0.1.6/lgtm-aarch64-macos.tar.gz"
-      sha256 "24485090d4f20df2dbffaba0df40f14e3cfef601c1166e5b016fdd66631d453a"
+      url "https://github.com/kunkka19xx/lgtm/releases/download/v0.1.7/lgtm-aarch64-macos.tar.gz"
+      sha256 "6dbbf8519b8e8f0ee1de12f111a42fa1f23cf89ff59e0b9252697f0bcc8d45ce"
     end
     on_intel do
-      url "https://github.com/kunkka19xx/lgtm/releases/download/v0.1.6/lgtm-x86_64-macos.tar.gz"
-      sha256 "54f0f65b7946d2b964a3d85eca829d7dc23a69894dc267f5e3ab352744dd93e4"
+      url "https://github.com/kunkka19xx/lgtm/releases/download/v0.1.7/lgtm-x86_64-macos.tar.gz"
+      sha256 "7668f6080582e2ce78ee650b9d1a883bcd9d8a800eefbcf0fdaa318f9ce8b93d"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/kunkka19xx/lgtm/releases/download/v0.1.6/lgtm-aarch64-linux.tar.gz"
-      sha256 "ffda8a199d5d31c64250fc85c9edf52da169b95f17e3cce5acadabbb896902df"
+      url "https://github.com/kunkka19xx/lgtm/releases/download/v0.1.7/lgtm-aarch64-linux.tar.gz"
+      sha256 "ce1cd89102bc1d5648cc9686821a3a448877342ff1fde613174472d460c4abaf"
     end
     on_intel do
-      url "https://github.com/kunkka19xx/lgtm/releases/download/v0.1.6/lgtm-x86_64-linux.tar.gz"
-      sha256 "e8b6a9e8c3d812baa90dfa050a197b438a74daf45a707f8dcfde278ce88ce897"
+      url "https://github.com/kunkka19xx/lgtm/releases/download/v0.1.7/lgtm-x86_64-linux.tar.gz"
+      sha256 "d677b68323be7855599bb295807065e0be8488d22d26a139d1b71f895e417105"
     end
   end
 
